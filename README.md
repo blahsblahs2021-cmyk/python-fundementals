@@ -1,14 +1,14 @@
-#Todo List
+# Todo List
 A python console app to make users add their tasks to do
 
-##Features
+## Features
 - Show menu
 - Add Tasks
 - Show tasks
 - Remove tasks
 
-#How to run
+# How to run
 python todo_list.py
 
-##What i learned
+## What i learned
 Adding to a list, Remove from list, loops, try/except
