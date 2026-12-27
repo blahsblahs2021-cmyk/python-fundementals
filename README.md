@@ -17,10 +17,11 @@ Adding to a list, Remove from list, loops, try/except
 ## Tunisia Dashboard
 A Python app that make the user to choose to see the weather in his city and the exchange rate to his currency
 ## Features:
-- Weather for Tunisian's city
+- Weather for Tunisian's cities
 - Currency USD to TND/EUR/GBP
-- History saved in text file "history.txt"
-
+- History saved in a text file "history.txt"
+- Clear History
+  
 ### Made with: 
 Python, requests, Open-Meteo API, ExchangeRate API
 ## How to run: 
